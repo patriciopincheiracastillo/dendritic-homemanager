@@ -1,0 +1,19 @@
+*.sw*
+result
+result-*
+*.qcow2
+
+*.sw*
+result
+result-*
+*.qcow2
+
+*.sw*
+result
+result-*
+*.qcow2
+
+# Llaves privadas locales
+keys.txt
+*.key
+*age-key*
