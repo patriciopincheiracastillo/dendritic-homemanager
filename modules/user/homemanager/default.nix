@@ -19,6 +19,7 @@
     home.packages = with pkgs; [
       #  My user Pkgs
       neovim
+      fastfech
     ];
   };
 }
