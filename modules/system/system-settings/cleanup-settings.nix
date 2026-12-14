@@ -3,7 +3,7 @@
     nix.gc = {
           automatic = true;
           dates = "weekly";
-          option = "--delete-older-than 3-d";
+          options = "--delete-older-than 3d";
     };
   };
 }
