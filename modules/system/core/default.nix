@@ -1,12 +1,13 @@
 {self, ...}: {
-  flake.nixosModules.system = {pkgs, ...}: let
-    modules = with self.nixosModules; [
+  flake.nixosModules.system = {pkgs, ...}: {
+    imports = with self.nixosModules; [
       user
-      network
+      networking
       bootloader
       imports
       experimental-features
       cleanup-settings
+      sops
     ];
     enviroment.systemPackages = with pkgs; [ # Emergency programs for system rescue with access from 
                                              #  user and root
@@ -34,7 +35,5 @@
      unzip
      zip
     ];
-
-    in {
-    };
+  };
 }
