@@ -1,18 +1,15 @@
 {self, ...}: {
   flake.nixosModules.system = {pkgs, ...}: {
     imports = with self.nixosModules; [
-      user
-      networking
-      bootloader
-      imports
-      experimental-features
-      cleanup-settings
-      sops
+      core-imports
+      system-settings
+      system-imports
     ];
     enviroment.systemPackages = with pkgs; [ # Emergency programs for system rescue with access from 
-                                             #  user and root
+                                             #  user and root. Programs comented are activated in 
+                                             #  thier respective default.nix document 
        # Version control
-      git
+      #git
       age
       sops
 
