@@ -25,8 +25,8 @@
     };
     
     xdg.configFile."nvim" = {
-      source = ./nvim
-      recursive = true
+      source = ./nvim;
+      recursive = true;
     };
 
     xdg.configFile."nvim/lua/plugins/disable-mason.lua".text = ''
