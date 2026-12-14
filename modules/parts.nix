@@ -1,6 +1,6 @@
 {lib, ...}: {
   options.flake.homeModules = lib.mkOption {
-    type = lib.types.lazyAttrsOf lib.types.deferredModules;
+    type = lib.types.lazyAttrsOf lib.types.deferredModule;
     default = {};
   };
 
