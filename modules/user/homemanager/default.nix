@@ -18,7 +18,6 @@
 
     home.packages = with pkgs; [
       #  My user Pkgs
-      lazyvim
       neovim
     ];
   };
