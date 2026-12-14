@@ -5,7 +5,8 @@
       system-settings
       system-imports
     ];
-    enviroment.systemPackages = with pkgs; [ # Emergency programs for system rescue with access from 
+    environment.systemPackages = with pkgs; [ # Emergency programs for system
+rescue with access from 
                                              #  user and root. Programs comented are activated in 
                                              #  thier respective default.nix document 
        # Version control
