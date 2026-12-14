@@ -1,4 +1,4 @@
-{inputs, ...}: {
+{self, inputs, ...}: {
   flake.nixosModules.home-manager = {
     imports = [ inputs.home-manager.nixosModules.home-manager ];
 
@@ -10,6 +10,9 @@
 
   # config of patriciopc
   flake.homeModules.patricio-base = {pkgs, lib,  ...}: {
+    imports = with self.homeModules; [
+      home-manager-imports
+    ];
     home.username = lib.mkDefault  "patriciopc";
     home.homeDirectory = lib.mkDefault  "/home/patriciopc";
     home.stateVersion = "26.11";
@@ -17,9 +20,9 @@
     programs.home-manager.enable = true;
 
     home.packages = with pkgs; [
-      #  My user Pkgs
-      neovim
-      fastfech
+      #  My user Pkgs. Comented programs are activated from thier config documents
+      #neovim
+      fastfetch
     ];
   };
 }
