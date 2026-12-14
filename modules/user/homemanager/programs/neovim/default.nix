@@ -19,7 +19,7 @@
          # LSPs
         nixd
         alejandra
-        lua-languaje-server
+        lua-language-server
         stylua
       ];
     };
