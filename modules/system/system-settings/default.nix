@@ -1,6 +1,6 @@
 {self, ...}: { 
   flake.nixosModules.system-settings = {...}: {
-    imports = with self.nixModules; [
+    imports = with self.nixosModules; [
       cleanup-settings
 
       ];
