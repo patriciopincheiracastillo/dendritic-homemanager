@@ -1,8 +1,8 @@
-{...}: { 
+{self, ...}: { 
   #define flake par nixosModule "imports"
   flake.nixosModules.core-imports = {...}: {
        # Import sibling file
-    imports = [
+    imports = with self.nixosModules;  [
       user
       networking
       bootloader

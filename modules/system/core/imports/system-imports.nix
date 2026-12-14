@@ -1,6 +1,6 @@
-{...}: { 
+{self, ...}: { 
   flake.nixosModules.system-imports = {...}: {
-    imports = [
+    imports = with self.nixosModules; [
       git
       sops
             
