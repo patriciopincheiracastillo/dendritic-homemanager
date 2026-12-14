@@ -7,7 +7,7 @@
        age.keyFile = "/var/lib/sops-nix/key.txt";
 
       # declare the secrets yuo want to extract to /run/secrets/
-       secrets.user_password_hash + {
+       secrets.user_password_hash = {
          neededForUsers = true;
        };
      };
