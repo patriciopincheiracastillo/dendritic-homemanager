@@ -11,7 +11,7 @@
   # config of patriciopc
   flake.homeModules.patricio-base = {pkgs, lib,  ...}: {
     imports = with self.homeModules; [
-      home-manager-imports
+      home-manager-imports-patricio
     ];
     home.username = lib.mkDefault  "patriciopc";
     home.homeDirectory = lib.mkDefault  "/home/patriciopc";

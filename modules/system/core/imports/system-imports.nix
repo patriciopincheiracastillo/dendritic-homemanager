@@ -3,6 +3,8 @@
     imports = with self.nixosModules; [
       git
       sops
+      ssh
+      audio
             
       ];
     };

@@ -9,7 +9,7 @@
          "1.1.1.1"
          "8.8.8.8"
        ];
-       firewall.enable = false;
+       firewall.enable = true;
      };
 
      systemd.services.NetworkManager-wait-online.enable = false;

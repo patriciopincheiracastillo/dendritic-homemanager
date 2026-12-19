@@ -1,8 +1,10 @@
 keys:
   - &patricio age1x77ssvv9srscn0p8z7jlg6waza5ksfxlystekh5j3vcseztkkqksttwe3d
+  - &host_patriciopc age1fjgq8c9786vplhqhq65vwjrzwlpg89x2umkfy650x72dj2q6svuswvsz45
 
 creation_rules:
   - path_regex: modules/system/system-programs/sops/secrets/[^/]+\.(yaml|json|env|ini)$
     key_groups:
       - age:
           - *patricio
+          - *host_patriciopc
