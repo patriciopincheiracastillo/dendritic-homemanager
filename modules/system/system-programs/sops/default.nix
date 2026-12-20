@@ -1,8 +1,6 @@
 {inputs, ...}: {
    flake.nixosModules.sops = {config, ...}: {
      imports = [inputs.sops-nix.nixosModules.sops];
-     
-     services.openssh.enable = true;
 
  
      sops = {

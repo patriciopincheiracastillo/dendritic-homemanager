@@ -31,7 +31,7 @@
 
     xdg.configFile."nvim/lua/plugins/disable-mason.lua".text = ''
       return {
-        {"mason-org/mason.nvim", enabled = flase},
+        {"mason-org/mason.nvim", enabled = false},
         {"mason-org/mason-lspconfig.nvim", enabled = false},
       }
     '';
