@@ -12,3 +12,4 @@
   flake.nixosModules.power-amd-smu = { ... }: {
     hardware.cpu.amd.ryzen-smu.enable = true;
   };
+}
