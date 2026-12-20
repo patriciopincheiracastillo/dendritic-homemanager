@@ -7,7 +7,7 @@ flake.nixosModules.graphics-tools = { pkgs, ... }: {
       vulkan-tools    # Provee `vulkaninfo`
       mesa-demos      # Provee `glxinfo`
       amdgpu_top      # Monitor en tiempo real para GPUs AMD
-      nvtopPackages.amd
+      nvtop
     ];
   };
 }
