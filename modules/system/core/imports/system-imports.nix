@@ -4,7 +4,6 @@
       git
       sops
       ssh
-      audio
             
       ];
     };
