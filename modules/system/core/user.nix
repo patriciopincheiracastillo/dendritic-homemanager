@@ -5,8 +5,7 @@
        home = "/home/patriciopc";
        hashedPasswordFile = config.sops.secrets.user_password_hash.path;
        extraGroups = [
-         "root"
-         "Wheel"
+         "wheel"
          "networkmanager"
          ];
      };
