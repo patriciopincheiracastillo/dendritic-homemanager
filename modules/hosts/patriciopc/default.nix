@@ -6,10 +6,12 @@
        audio-hdmi-avr
        #audio-rtp-sender
        patriciopc-graphical-imports
+       bluetooth-imports
        home-manager {
          home-manager.users.patriciopc.imports = [
            self.homeModules.patricio-base
            self.homeModules.audio-tools
+           self.homeModules.bluetooth-tools
          ];
        }];
    };
