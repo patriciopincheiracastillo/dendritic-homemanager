@@ -4,7 +4,7 @@
        patricio-configuration
        system
        audio-hdmi-avr
-       audio-rtp-sender
+       #audio-rtp-sender
        patriciopc-graphical-imports
        home-manager {
          home-manager.users.patriciopc.imports = [
