@@ -11,4 +11,4 @@ flake.nixosModules.graphics-tools = { pkgs, ... }: {
     ];
   };
 }
-}
+
