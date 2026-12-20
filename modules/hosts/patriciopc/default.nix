@@ -1,5 +1,5 @@
 {self, inputs, ...}: {
-   flake.nixosConfigurations.host = inputs.nixpkgs.lib.nixosSystem {
+   flake.nixosConfigurations.patriciopc = inputs.nixpkgs.lib.nixosSystem {
      modules = with self.nixosModules; [
        patricio-configuration
        system
