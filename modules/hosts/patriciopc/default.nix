@@ -8,6 +8,7 @@
        bluetooth-imports
        patriciopc-peripherals-imports
        patriciopc-power-imports
+       patriciopc-storage-imports
        home-manager {
          home-manager.users.patriciopc.imports = [
            self.homeModules.patricio-base
