@@ -1,7 +1,7 @@
 {...}: {
-   flake.nixosModules.bootloader = {pkgs, ...}: {
+   flake.nixosModules.bootloader = {pkgs, lib, ...}: {
      boot = {
-       kernelPackages = lib.makeDefault pkgs.linuxPackages_latest;
+       kernelPackages = lib.mkDefault pkgs.linuxPackages_latest;
 
        loader = {
          timeout = 2;
